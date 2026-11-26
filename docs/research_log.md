@@ -73,6 +73,16 @@
 Identify the available camera and establish a preliminary image acquisition protocol for outdoor waste detection.
 
 
+## Phase 2 - Preliminary Camera Test
 
+- Webcam connection through OpenCV: successful.
+- Camera index tested: 0.
+- Reported default resolution: 640x480 (VGA).
+- Reported frame rate: approximately 29.97 FPS.
+- Resolution requests tested: 640x480, 1280x720, 1920x1080, 800x600, 1024x768.
+- Camera reported 640x480 for all tested resolution requests.
+- Camera hardware model has not yet been identified.
+- Camera image color issue (yellow appearance) has not yet been investigated.
+- This is an initial technical test, not formal data collection.
 
 
