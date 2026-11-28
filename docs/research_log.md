@@ -128,7 +128,16 @@ Analyze validation prediction errors, confusion matrices, and dataset limitation
 - Reviewed the installed Ultralytics 8.4.218 matching implementation.
 - Exported predictions for all 291 validation images and generated per-image error CSVs and visual comparison sheets.
 - Visual examples suggest difficulties with dense scenes, small objects, and complex outdoor backgrounds. These observations are not a quantified robustness evaluation.
-- A possible annotation issue was observed in some images with empty labels, but no annotation changes were made.
+- Unmatched predictions were investigated in Stage 04; reviewed examples corresponded to non-target raw classes. Source annotation completeness has not been established.
 - The independent prediction export differs from the official confusion matrix by one prediction's class allocation; official validation results remain authoritative.
 - No model retraining, dataset modification, test-set evaluation, Git commit, or push was performed.
 - Detailed report: `docs/reports/03_validation_error_analysis.md`.
+
+## 2026-11-28 — Targeted annotation and label conversion audit
+
+- Four unmatched-prediction candidates were compared with original LitterPicker labels.
+- Images 000038, 000034, 000041, and 000047 contain non-target original classes; none establishes a missing Bottle or Can annotation.
+- Full validation conversion audit passed: 291 images, 97 target boxes matched exactly, zero missing label files, zero box discrepancies, and 441 non-target annotations excluded.
+- The audit verifies raw-to-processed label conversion, not completeness of the original source annotations.
+- No dataset labels or model weights were modified.
+- Detailed report: `docs/reports/04_targeted_annotation_review.md`.
