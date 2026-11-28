@@ -118,3 +118,17 @@ The model is still preliminary and is not considered deployment-ready. Outdoor r
 
 ### Next Stage
 Analyze validation prediction errors, confusion matrices, and dataset limitations before designing further experiments.
+
+## 2026-11-28 — Validation error analysis
+
+- Completed validation error analysis for the selected YOLOv8s baseline.
+- Original validation reference: P=0.467, R=0.298, mAP@0.5=0.293, mAP@0.5:0.95=0.214.
+- Inspected the F1 curve and used confidence 0.24725 for a separate confusion-matrix diagnostic.
+- Official fixed-confidence confusion matrix: Bottle row [16, 2, 21], Can row [0, 12, 11], Background row [35, 32, 0].
+- Reviewed the installed Ultralytics 8.4.218 matching implementation.
+- Exported predictions for all 291 validation images and generated per-image error CSVs and visual comparison sheets.
+- Visual examples suggest difficulties with dense scenes, small objects, and complex outdoor backgrounds. These observations are not a quantified robustness evaluation.
+- A possible annotation issue was observed in some images with empty labels, but no annotation changes were made.
+- The independent prediction export differs from the official confusion matrix by one prediction's class allocation; official validation results remain authoritative.
+- No model retraining, dataset modification, test-set evaluation, Git commit, or push was performed.
+- Detailed report: `docs/reports/03_validation_error_analysis.md`.
