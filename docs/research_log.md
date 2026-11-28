@@ -86,3 +86,35 @@ Identify the available camera and establish a preliminary image acquisition prot
 - This is an initial technical test, not formal data collection.
 
 
+
+## Stage 03 - Preliminary YOLOv8s Baseline Experiments
+
+**Status:** COMPLETED (Preliminary)
+
+### Experiments
+- YOLOv8s 10-epoch baseline completed.
+- YOLOv8s 30-epoch baseline completed.
+- Continued training from the 30-epoch best checkpoint completed to epoch 60.
+- Best checkpoint for continued training: epoch 57.
+- AMP disabled throughout these experiments.
+- Batch size reduced to 4 after a CUDA/cuDNN execution failure during the continued-training attempt.
+
+### Best Validation Results
+- Precision: 0.46326
+- Recall: 0.29817
+- mAP@0.5: 0.29286
+- mAP@0.5:0.95: 0.21426
+
+### Preliminary Conclusion
+Continued training improved Precision and mAP metrics compared with the 30-epoch baseline, while Recall remained approximately unchanged.
+
+The model is still preliminary and is not considered deployment-ready. Outdoor robustness and independent generalization have not been established.
+
+### Report
+`docs/reports/02_baseline_training_evaluation.md`
+
+### Artifacts
+`runs/detect/experiments/baseline/`
+
+### Next Stage
+Analyze validation prediction errors, confusion matrices, and dataset limitations before designing further experiments.
