@@ -190,3 +190,14 @@ Under the 373 policy, split group counts are Train 338, Validation 183, Test 167
 These are candidate groups, not verified video or recording IDs. The overlap remains a potential group-leakage concern, not confirmed video-level leakage. Official split assignments, source annotations, images, and test set were not modified.
 
 **Detailed reproducibility report:** `docs/reports/10_plitterstreet_candidate_group_reconciliation.md`
+
+
+## pLitterStreet Candidate-Group Reproduction Script ? 2026-12-01
+
+The historical 373/375 candidate-group totals were reproduced from the official Train, Validation, and Test annotation JSON files using `scripts/reproduce_plitterstreet_candidate_groups.py`. The two policies differ only in whether the two unmatched Mekong filenames are excluded or assigned filename-specific singleton candidate groups. Both are Train-only; both policies produce 196 multi-split candidate groups, including 119 present in all three splits.
+
+Regression checks passed for the expected totals, exact unmatched filenames, and zero unresolved paths. Generated outputs are retained under `reports/plitterstreet_candidate_group_reproduction/`.
+
+**Limitation:** matching aggregate totals does not prove per-image group assignments or authoritative recording identity. These remain path/filename-derived candidate groups, and multi-split overlap is a potential leakage concern rather than confirmed recording-level leakage. No source data, annotations, official splits, or weights were modified.
+
+**Detailed report:** `docs/reports/11_plitterstreet_candidate_group_reproduction.md`
