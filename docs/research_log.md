@@ -171,3 +171,22 @@ Previously recorded analysis of the official pLitterStreet split annotations:
 ## Data Integrity / Change Record
 
 The audits above were recorded as read-only analyses unless a report explicitly states otherwise. Preserve raw datasets, source annotations, official split files, and existing model weights. Any future correction must be versioned and documented; historical counts and results must not be silently overwritten.
+
+## pLitterStreet Candidate-Group Count Reconciliation — 2026-12-01
+
+**Status:** HISTORICAL COUNT DISCREPANCY REPRODUCED; SOURCE-RECORDING IDENTITY UNVERIFIED
+
+A read-only calculation against the official Train, Validation, and Test annotation JSON files reproduced both historical totals:
+
+- **373 groups** when the two Mekong filenames that do not match the provisional `ATT<number>_` pattern are excluded.
+- **375 groups** when each unmatched filename is assigned its own filename-specific singleton candidate group.
+
+The two unmatched filenames are `15827077730558065475701396371366.jpg` and `15815000845138764992574294229303.jpg`; both occur in Train only. Mekong contains 417 images in the combined annotation file: 415 ATT-prefixed and two unmatched.
+
+Under the 373 policy, split group counts are Train 338, Validation 183, Test 167. Under the 375 policy, they are Train 340, Validation 183, Test 167. The difference is exactly two Train-only groups. All other membership categories are unchanged; 196 groups occur in multiple splits, including 119 in all three.
+
+**Reporting convention:** retain 375 as the inclusive path/filename-derived candidate-group count, explicitly flagging the two unmatched images as singleton groups with unverified provenance. Preserve 373 as the exclude-unmatched alternative for historical comparison. Neither policy proves that the two images came from separate recordings.
+
+These are candidate groups, not verified video or recording IDs. The overlap remains a potential group-leakage concern, not confirmed video-level leakage. Official split assignments, source annotations, images, and test set were not modified.
+
+**Detailed reproducibility report:** `docs/reports/10_plitterstreet_candidate_group_reconciliation.md`
