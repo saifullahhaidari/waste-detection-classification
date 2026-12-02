@@ -1,0 +1,52 @@
+{
+  "report_title": "pLitterStreet Source Annotation Metadata Audit Summary",
+  "version": 1,
+  "source_report": "reports\\plitterstreet_visual_adjudication\\source_annotation_metadata_audit_v1.csv",
+  "scope": {
+    "sample_count": 7,
+    "samples": [
+      16,
+      18,
+      26,
+      28,
+      29,
+      30,
+      31
+    ],
+    "purpose": "Summarize source-record linkage, bounding-box consistency, human visual adjudication, and source metadata discrepancies."
+  },
+  "checks": {
+    "all_image_annotation_links_pass": true,
+    "all_manifest_source_bbox_checks_pass": true,
+    "all_source_categories_are_bottle": true
+  },
+  "source_isbbox_counts": {
+    "True": 4,
+    "False": 3
+  },
+  "image_metadata_discrepancies": {
+    "annotated_false_count": 7,
+    "num_annotations_zero_count": 7,
+    "category_ids_empty_count": 7,
+    "interpretation": "All seven image records have these metadata values, while corresponding annotation records exist separately in the source annotations array."
+  },
+  "isbbox_false_samples": [
+    29,
+    30,
+    31
+  ],
+  "human_adjudication": {
+    "accepted_count": 7,
+    "all_human_bbox_assessments_correct": true,
+    "all_human_material_assessments_plastic": true
+  },
+  "interpretation_and_limits": [
+    "PASS indicates identifier linkage and source-to-manifest bbox consistency only.",
+    "The source category 'bottle' does not independently establish plastic material.",
+    "isbbox=False is source metadata and does not by itself prove visual bbox incorrectness.",
+    "Human visual confirmation and source metadata are retained as separate evidence.",
+    "The image-level metadata discrepancy is recorded but not corrected.",
+    "This summary does not certify the complete source dataset as ground truth."
+  ],
+  "source_files_modified": false
+}

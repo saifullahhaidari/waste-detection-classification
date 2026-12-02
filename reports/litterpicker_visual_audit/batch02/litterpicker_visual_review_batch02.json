@@ -1,0 +1,713 @@
+{
+  "title": "LitterPicker Visual Review Batch 02",
+  "status": "AWAITING_HUMAN_VISUAL_REVIEW",
+  "random_seed": 43,
+  "previous_batch_excluded": true,
+  "images": 30,
+  "records": [
+    {
+      "review_index": 1,
+      "split": "train",
+      "image": "extracted/train/images/000011_jpg.rf.4e36591fb531fdf2d9d91a560bf5a3b3.jpg",
+      "label": "extracted/train/labels/000011_jpg.rf.4e36591fb531fdf2d9d91a560bf5a3b3.txt",
+      "classes": [
+        1
+      ],
+      "objects": [
+        {
+          "source_class_id": 5,
+          "class_id": 1,
+          "class_name": "drink_can",
+          "xywh_normalized": [
+            0.4176968119713728,
+            0.5998047828208882,
+            0.1561483409238777,
+            0.05954123962908736
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 2,
+      "split": "train",
+      "image": "extracted/train/images/000071_jpg.rf.0288790129490f8eb77baf601be11758.jpg",
+      "label": "extracted/train/labels/000071_jpg.rf.0288790129490f8eb77baf601be11758.txt",
+      "classes": [
+        0
+      ],
+      "objects": [
+        {
+          "source_class_id": 2,
+          "class_id": 0,
+          "class_name": "clear_plastic_bottle",
+          "xywh_normalized": [
+            0.6447368421052632,
+            0.678875,
+            0.10197368421052631,
+            0.12275
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 3,
+      "split": "train",
+      "image": "extracted/train/images/000086_JPG_jpg.rf.293b3f0ae6c00d2d043fbc9085abcd52.jpg",
+      "label": "extracted/train/labels/000086_JPG_jpg.rf.293b3f0ae6c00d2d043fbc9085abcd52.txt",
+      "classes": [
+        1
+      ],
+      "objects": [
+        {
+          "source_class_id": 5,
+          "class_id": 1,
+          "class_name": "drink_can",
+          "xywh_normalized": [
+            0.6143790849673203,
+            0.24617034313725492,
+            0.14297385620915032,
+            0.05116421568627451
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 4,
+      "split": "train",
+      "image": "extracted/train/images/000018_JPG_jpg.rf.d05dcee09c345e256357f4f6c4243cf8.jpg",
+      "label": "extracted/train/labels/000018_JPG_jpg.rf.d05dcee09c345e256357f4f6c4243cf8.txt",
+      "classes": [
+        0
+      ],
+      "objects": [
+        {
+          "source_class_id": 2,
+          "class_id": 0,
+          "class_name": "clear_plastic_bottle",
+          "xywh_normalized": [
+            0.4293300653594771,
+            0.23223039215686275,
+            0.05065359477124183,
+            0.015318627450980392
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 5,
+      "split": "train",
+      "image": "extracted/train/images/000094_jpg.rf.be13ba8b7c652d6a0975b9cee9ccbbd3.jpg",
+      "label": "extracted/train/labels/000094_jpg.rf.be13ba8b7c652d6a0975b9cee9ccbbd3.txt",
+      "classes": [
+        1
+      ],
+      "objects": [
+        {
+          "source_class_id": 5,
+          "class_id": 1,
+          "class_name": "drink_can",
+          "xywh_normalized": [
+            0.5451923076923076,
+            0.4934294871794872,
+            0.7408653846153846,
+            0.46057692307692305
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 6,
+      "split": "train",
+      "image": "extracted/train/images/000102_JPG_jpg.rf.9b06541f1b54b9ff9ef3a1dbcbabd86d.jpg",
+      "label": "extracted/train/labels/000102_JPG_jpg.rf.9b06541f1b54b9ff9ef3a1dbcbabd86d.txt",
+      "classes": [
+        0
+      ],
+      "objects": [
+        {
+          "source_class_id": 2,
+          "class_id": 0,
+          "class_name": "clear_plastic_bottle",
+          "xywh_normalized": [
+            0.6109068627450981,
+            0.5816482843137255,
+            0.0821078431372549,
+            0.03278186274509804
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 7,
+      "split": "train",
+      "image": "extracted/train/images/000088_JPG_jpg.rf.741dbd9bdee554eb77866dbbfaf6ffce.jpg",
+      "label": "extracted/train/labels/000088_JPG_jpg.rf.741dbd9bdee554eb77866dbbfaf6ffce.txt",
+      "classes": [
+        0
+      ],
+      "objects": [
+        {
+          "source_class_id": 2,
+          "class_id": 0,
+          "class_name": "clear_plastic_bottle",
+          "xywh_normalized": [
+            0.5565767973856209,
+            0.47349877450980393,
+            0.04125816993464052,
+            0.013174019607843137
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 8,
+      "split": "train",
+      "image": "extracted/train/images/000005_jpg.rf.958e7a5c4e104e3e8e061bbfc0c3b9dd.jpg",
+      "label": "extracted/train/labels/000005_jpg.rf.958e7a5c4e104e3e8e061bbfc0c3b9dd.txt",
+      "classes": [
+        0
+      ],
+      "objects": [
+        {
+          "source_class_id": 2,
+          "class_id": 0,
+          "class_name": "clear_plastic_bottle",
+          "xywh_normalized": [
+            0.7804276315789473,
+            0.7865,
+            0.3119517543859649,
+            0.0555
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 9,
+      "split": "train",
+      "image": "extracted/train/images/000114_JPG_jpg.rf.af7de4e4df3588a1101e925d5d68d085.jpg",
+      "label": "extracted/train/labels/000114_JPG_jpg.rf.af7de4e4df3588a1101e925d5d68d085.txt",
+      "classes": [
+        1
+      ],
+      "objects": [
+        {
+          "source_class_id": 5,
+          "class_id": 1,
+          "class_name": "drink_can",
+          "xywh_normalized": [
+            0.5793504901960784,
+            0.6096813725490197,
+            0.07598039215686274,
+            0.07802287581699346
+          ]
+        },
+        {
+          "source_class_id": 5,
+          "class_id": 1,
+          "class_name": "drink_can",
+          "xywh_normalized": [
+            0.5249693627450981,
+            0.5600490196078431,
+            0.045649509803921566,
+            0.051470588235294115
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 10,
+      "split": "train",
+      "image": "extracted/train/images/000039_JPG_jpg.rf.27c3e412989a144fd435e14c02afc14c.jpg",
+      "label": "extracted/train/labels/000039_JPG_jpg.rf.27c3e412989a144fd435e14c02afc14c.txt",
+      "classes": [
+        1
+      ],
+      "objects": [
+        {
+          "source_class_id": 5,
+          "class_id": 1,
+          "class_name": "drink_can",
+          "xywh_normalized": [
+            0.47794117647058826,
+            0.4635416666666667,
+            0.08251633986928104,
+            0.06740196078431372
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 11,
+      "split": "valid",
+      "image": "extracted/valid/images/000046_JPG_jpg.rf.d654a8a6e192125ad092ad7deacc585e.jpg",
+      "label": "extracted/valid/labels/000046_JPG_jpg.rf.d654a8a6e192125ad092ad7deacc585e.txt",
+      "classes": [
+        1
+      ],
+      "objects": [
+        {
+          "source_class_id": 5,
+          "class_id": 1,
+          "class_name": "drink_can",
+          "xywh_normalized": [
+            0.45241013071895425,
+            0.5027573529411765,
+            0.08782679738562091,
+            0.028799019607843136
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 12,
+      "split": "valid",
+      "image": "extracted/valid/images/000060_JPG_jpg.rf.7eb2b611f558d40cda22acaedf9b18ac.jpg",
+      "label": "extracted/valid/labels/000060_JPG_jpg.rf.7eb2b611f558d40cda22acaedf9b18ac.txt",
+      "classes": [
+        0
+      ],
+      "objects": [
+        {
+          "source_class_id": 2,
+          "class_id": 0,
+          "class_name": "clear_plastic_bottle",
+          "xywh_normalized": [
+            0.41544117647058826,
+            0.4803921568627451,
+            0.12254901960784313,
+            0.18566176470588236
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 13,
+      "split": "valid",
+      "image": "extracted/valid/images/000019_JPG_jpg.rf.574eee0278e3115f2a7c463cc4581ed3.jpg",
+      "label": "extracted/valid/labels/000019_JPG_jpg.rf.574eee0278e3115f2a7c463cc4581ed3.txt",
+      "classes": [
+        0
+      ],
+      "objects": [
+        {
+          "source_class_id": 2,
+          "class_id": 0,
+          "class_name": "clear_plastic_bottle",
+          "xywh_normalized": [
+            0.5170036764705882,
+            0.38419117647058826,
+            0.033394607843137254,
+            0.016748366013071895
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 14,
+      "split": "valid",
+      "image": "extracted/valid/images/000023_jpg.rf.65807222584671fe65893996f2095ae7.jpg",
+      "label": "extracted/valid/labels/000023_jpg.rf.65807222584671fe65893996f2095ae7.txt",
+      "classes": [
+        0
+      ],
+      "objects": [
+        {
+          "source_class_id": 2,
+          "class_id": 0,
+          "class_name": "clear_plastic_bottle",
+          "xywh_normalized": [
+            0.3555372807017544,
+            0.392625,
+            0.07182017543859649,
+            0.01325
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 15,
+      "split": "valid",
+      "image": "extracted/valid/images/IMG_4889_JPG_jpg.rf.be3cb7c439bd6563c9b3da4bcd35d666.jpg",
+      "label": "extracted/valid/labels/IMG_4889_JPG_jpg.rf.be3cb7c439bd6563c9b3da4bcd35d666.txt",
+      "classes": [
+        1
+      ],
+      "objects": [
+        {
+          "source_class_id": 5,
+          "class_id": 1,
+          "class_name": "drink_can",
+          "xywh_normalized": [
+            0.45465686274509803,
+            0.3854166666666667,
+            0.10702614379084967,
+            0.03799019607843137
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 16,
+      "split": "valid",
+      "image": "extracted/valid/images/000074_jpg.rf.79c237bca0860cf7171b81e993a2a7d2.jpg",
+      "label": "extracted/valid/labels/000074_jpg.rf.79c237bca0860cf7171b81e993a2a7d2.txt",
+      "classes": [
+        1
+      ],
+      "objects": [
+        {
+          "source_class_id": 5,
+          "class_id": 1,
+          "class_name": "drink_can",
+          "xywh_normalized": [
+            0.6576278659611993,
+            0.4445684523809524,
+            0.046296296296296294,
+            0.046378968253968256
+          ]
+        },
+        {
+          "source_class_id": 5,
+          "class_id": 1,
+          "class_name": "drink_can",
+          "xywh_normalized": [
+            0.5855379188712522,
+            0.27914186507936506,
+            0.08112874779541446,
+            0.0339781746031746
+          ]
+        },
+        {
+          "source_class_id": 5,
+          "class_id": 1,
+          "class_name": "drink_can",
+          "xywh_normalized": [
+            0.6014109347442681,
+            0.33978174603174605,
+            0.04056437389770723,
+            0.04712301587301587
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 17,
+      "split": "valid",
+      "image": "extracted/valid/images/000087_JPG_jpg.rf.510fa1cb876021f3bdb0dfad798e981d.jpg",
+      "label": "extracted/valid/labels/000087_JPG_jpg.rf.510fa1cb876021f3bdb0dfad798e981d.txt",
+      "classes": [
+        0
+      ],
+      "objects": [
+        {
+          "source_class_id": 2,
+          "class_id": 0,
+          "class_name": "clear_plastic_bottle",
+          "xywh_normalized": [
+            0.5581173780487805,
+            0.4021849593495935,
+            0.078125,
+            0.051321138211382115
+          ]
+        },
+        {
+          "source_class_id": 2,
+          "class_id": 0,
+          "class_name": "clear_plastic_bottle",
+          "xywh_normalized": [
+            0.3046875,
+            0.1448170731707317,
+            0.027057926829268292,
+            0.036585365853658534
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 18,
+      "split": "valid",
+      "image": "extracted/valid/images/000028_JPG_jpg.rf.5bed5dbc19de9f2872f51ac0c66c1ef7.jpg",
+      "label": "extracted/valid/labels/000028_JPG_jpg.rf.5bed5dbc19de9f2872f51ac0c66c1ef7.txt",
+      "classes": [
+        1
+      ],
+      "objects": [
+        {
+          "source_class_id": 5,
+          "class_id": 1,
+          "class_name": "drink_can",
+          "xywh_normalized": [
+            0.582312091503268,
+            0.5966605392156863,
+            0.21772875816993464,
+            0.11917892156862746
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 19,
+      "split": "valid",
+      "image": "extracted/valid/images/000010_jpg.rf.93270f532ea2de38cba069db561680b5.jpg",
+      "label": "extracted/valid/labels/000010_jpg.rf.93270f532ea2de38cba069db561680b5.txt",
+      "classes": [
+        0
+      ],
+      "objects": [
+        {
+          "source_class_id": 2,
+          "class_id": 0,
+          "class_name": "clear_plastic_bottle",
+          "xywh_normalized": [
+            0.72475,
+            0.8092105263157895,
+            0.02,
+            0.03179824561403509
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 20,
+      "split": "valid",
+      "image": "extracted/valid/images/000027_jpg.rf.e8e0488a7d6f826dcdfe9d0444d86e30.jpg",
+      "label": "extracted/valid/labels/000027_jpg.rf.e8e0488a7d6f826dcdfe9d0444d86e30.txt",
+      "classes": [
+        1
+      ],
+      "objects": [
+        {
+          "source_class_id": 5,
+          "class_id": 1,
+          "class_name": "drink_can",
+          "xywh_normalized": [
+            0.46121794871794874,
+            0.5135817307692307,
+            0.6673076923076923,
+            0.33822115384615387
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 21,
+      "split": "test",
+      "image": "extracted/test/images/000013_jpg.rf.06c8796e4e4a70c4cf74f52d3bc1a093.jpg",
+      "label": "extracted/test/labels/000013_jpg.rf.06c8796e4e4a70c4cf74f52d3bc1a093.txt",
+      "classes": [
+        1
+      ],
+      "objects": [
+        {
+          "source_class_id": 5,
+          "class_id": 1,
+          "class_name": "drink_can",
+          "xywh_normalized": [
+            0.34672619047619047,
+            0.6233878968253969,
+            0.17096560846560846,
+            0.1341765873015873
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 22,
+      "split": "test",
+      "image": "extracted/test/images/000030_jpg.rf.a21ee233016bf5be308fade62b81837a.jpg",
+      "label": "extracted/test/labels/000030_jpg.rf.a21ee233016bf5be308fade62b81837a.txt",
+      "classes": [
+        1
+      ],
+      "objects": [
+        {
+          "source_class_id": 5,
+          "class_id": 1,
+          "class_name": "drink_can",
+          "xywh_normalized": [
+            0.4538061158100195,
+            0.5915080527086384,
+            0.12166558230318802,
+            0.15617374328940947
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 23,
+      "split": "test",
+      "image": "extracted/test/images/000069_JPG_jpg.rf.5f1839c6fc5de6a891a59d8220fb3e43.jpg",
+      "label": "extracted/test/labels/000069_JPG_jpg.rf.5f1839c6fc5de6a891a59d8220fb3e43.txt",
+      "classes": [
+        1
+      ],
+      "objects": [
+        {
+          "source_class_id": 5,
+          "class_id": 1,
+          "class_name": "drink_can",
+          "xywh_normalized": [
+            0.5126633986928104,
+            0.5608149509803921,
+            0.16748366013071894,
+            0.10814950980392157
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 24,
+      "split": "test",
+      "image": "extracted/test/images/000094_jpg.rf.c701ab9c032f1178c9993823a04d1b2a.jpg",
+      "label": "extracted/test/labels/000094_jpg.rf.c701ab9c032f1178c9993823a04d1b2a.txt",
+      "classes": [
+        0
+      ],
+      "objects": [
+        {
+          "source_class_id": 2,
+          "class_id": 0,
+          "class_name": "clear_plastic_bottle",
+          "xywh_normalized": [
+            0.4745649263721553,
+            0.43138177710843373,
+            0.41298527443105754,
+            0.5062123493975904
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 25,
+      "split": "test",
+      "image": "extracted/test/images/000047_jpg.rf.28a3a964d388fdbbf4be383e656a3483.jpg",
+      "label": "extracted/test/labels/000047_jpg.rf.28a3a964d388fdbbf4be383e656a3483.txt",
+      "classes": [
+        0
+      ],
+      "objects": [
+        {
+          "source_class_id": 2,
+          "class_id": 0,
+          "class_name": "clear_plastic_bottle",
+          "xywh_normalized": [
+            0.44819078947368424,
+            0.4755,
+            0.0893640350877193,
+            0.0365
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 26,
+      "split": "test",
+      "image": "extracted/test/images/000093_jpg.rf.461036be5c8cbcadcbd24c29b182033d.jpg",
+      "label": "extracted/test/labels/000093_jpg.rf.461036be5c8cbcadcbd24c29b182033d.txt",
+      "classes": [
+        0
+      ],
+      "objects": [
+        {
+          "source_class_id": 2,
+          "class_id": 0,
+          "class_name": "clear_plastic_bottle",
+          "xywh_normalized": [
+            0.5048076923076923,
+            0.841025641025641,
+            0.4894230769230769,
+            0.23653846153846153
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 27,
+      "split": "test",
+      "image": "extracted/test/images/000031_jpg.rf.43a1fe333cec431bdde4e80baed9c574.jpg",
+      "label": "extracted/test/labels/000031_jpg.rf.43a1fe333cec431bdde4e80baed9c574.txt",
+      "classes": [
+        1
+      ],
+      "objects": [
+        {
+          "source_class_id": 5,
+          "class_id": 1,
+          "class_name": "drink_can",
+          "xywh_normalized": [
+            0.4401431359791802,
+            0.5858955588091752,
+            0.2687052700065062,
+            0.15666178623718888
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 28,
+      "split": "test",
+      "image": "extracted/test/images/000091_jpg.rf.3af948c926521e4fe59d7480a1bf3393.jpg",
+      "label": "extracted/test/labels/000091_jpg.rf.3af948c926521e4fe59d7480a1bf3393.txt",
+      "classes": [
+        0
+      ],
+      "objects": [
+        {
+          "source_class_id": 2,
+          "class_id": 0,
+          "class_name": "clear_plastic_bottle",
+          "xywh_normalized": [
+            0.379625,
+            0.7834429824561403,
+            0.12925,
+            0.1699561403508772
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 29,
+      "split": "test",
+      "image": "extracted/test/images/000038_jpg.rf.99c3e57e57f9bfe6f3ef6db04cacc80b.jpg",
+      "label": "extracted/test/labels/000038_jpg.rf.99c3e57e57f9bfe6f3ef6db04cacc80b.txt",
+      "classes": [
+        0
+      ],
+      "objects": [
+        {
+          "source_class_id": 2,
+          "class_id": 0,
+          "class_name": "clear_plastic_bottle",
+          "xywh_normalized": [
+            0.8007105943152455,
+            0.7767684108527132,
+            0.1227390180878553,
+            0.0377906976744186
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 30,
+      "split": "test",
+      "image": "extracted/test/images/000040_JPG_jpg.rf.e181d278cf186bdd405a8211045db0bd.jpg",
+      "label": "extracted/test/labels/000040_JPG_jpg.rf.e181d278cf186bdd405a8211045db0bd.txt",
+      "classes": [
+        1
+      ],
+      "objects": [
+        {
+          "source_class_id": 5,
+          "class_id": 1,
+          "class_name": "drink_can",
+          "xywh_normalized": [
+            0.5232336956521739,
+            0.46757246376811595,
+            0.007336956521739131,
+            0.007608695652173913
+          ]
+        }
+      ]
+    }
+  ]
+}
