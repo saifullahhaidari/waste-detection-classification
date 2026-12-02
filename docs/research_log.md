@@ -201,3 +201,28 @@ Regression checks passed for the expected totals, exact unmatched filenames, and
 **Limitation:** matching aggregate totals does not prove per-image group assignments or authoritative recording identity. These remain path/filename-derived candidate groups, and multi-split overlap is a potential leakage concern rather than confirmed recording-level leakage. No source data, annotations, official splits, or weights were modified.
 
 **Detailed report:** `docs/reports/11_plitterstreet_candidate_group_reproduction.md`
+
+## Stage 08 — LitterPicker v8 Two-Class Candidate Audit and Visual Review
+
+**Date:** 2026-12-02  
+**Status:** CANDIDATE DATASET CONSTRUCTED; STRUCTURAL AUDIT PASSED; VISUAL REVIEW PARTIAL; TRAINING NOT STARTED
+
+This is a separate LitterPicker v8 export with 1,457 images (Train 1,018 / Validation 292 / Test 147). It must not be conflated with the earlier Stage 05 1,455-image snapshot (1,018 / 291 / 146).
+
+The source mapping is class 2 Clear Plastic Bottle and class 5 Drink Can. Source class 6 Glass Bottle is excluded. The source class Clear Plastic Bottle is narrower than all plastic beverage bottles.
+
+The complete source annotation audit counted 269 Clear Plastic Bottle boxes and 213 Drink Can boxes. No missing label files, malformed YOLO rows, or invalid normalized boxes were found; one Train label file was empty.
+
+A label-filtered subset was created, excluding images with annotated non-target classes and empty labels while preserving source split assignments. The candidate contains 159 images and 203 boxes (Train 105/137, Validation 35/44, Test 19/22). New class IDs are 0 clear_plastic_bottle and 1 drink_can. The candidate passed a structural audit: 159 image hashes matched source files; class IDs, boxes, YAML paths, and split counts matched; no errors were reported. This filter does not establish absence of unannotated objects.
+
+Visual review:
+- Batch 01: 29 images / 45 boxes; user confirmed all images visually acceptable. Different object orientations were not treated as defects.
+- Batch 02: 30 images / 34 boxes; 13 accepted images and 17 HOLD images. Split counts: Train 4 accepted/6 HOLD, Validation 3/7, Test 6/4.
+- Master register: 42 accepted images / 59 boxes; 17 HOLD images / 20 boxes; 100 unreviewed images / 124 boxes.
+
+The candidate YOLO directory still contains all 159 label-filtered images. The visual-review ledger has not yet been applied to create a smaller accepted-only derivative. Do not train on HOLD or unreviewed images. The Test accepted subset is small and must not be used to support strong generalization claims.
+
+YOLOv8n GPU preflight succeeded on one image (CUDA 12.6, GTX 1660 SUPER 6 GB, imgsz 640); detection count was zero. This was not training or evaluation. The 640-versus-960 comparison remains planned, not completed.
+
+**Detailed report:** docs/reports/12_litterpicker_v8_two_class_candidate_audit.md
+
