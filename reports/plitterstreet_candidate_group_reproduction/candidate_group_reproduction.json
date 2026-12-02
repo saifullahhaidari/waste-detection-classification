@@ -1,0 +1,1867 @@
+{
+  "exclude": {
+    "policy": "exclude",
+    "image_counts": {
+      "train": 9798,
+      "val": 1960,
+      "test": 1306
+    },
+    "unique_groups": 373,
+    "groups_per_split": {
+      "train": 338,
+      "val": 183,
+      "test": 167
+    },
+    "membership_counts": {
+      "train+val+test": 119,
+      "train": 147,
+      "train+val": 42,
+      "train+test": 30,
+      "val": 17,
+      "val+test": 5,
+      "test": 13
+    },
+    "multi_split_groups": 196,
+    "overlap_groups": {
+      "Rangsit_2021/GX134613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX034613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX114614": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX244613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX204613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010127": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Taladthai_2021/GX014430": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX064614": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX074614": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX054613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mawanella_2022/GX030139": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010105": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Taladthai_2021/GX054429": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Taladthai_2021/GX014429": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX224613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX054614": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX124613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Taladthai_2021/GX024429": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX114613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX174613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX124614": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Taladthai_2021/GX064430": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX014614": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX064613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Taladthai_2021/GX034430": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Hanwella_2022/GX010104": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX164613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX034614": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX194613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Taladthai_2021/GX044429": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Ubon_2022/GH010236": [
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/piles": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010107": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Taladthai_2021/GX054430": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Taladthai_2021/GX064429": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010145": [
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX084614": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX014613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT62": [
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX104613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Hanwella_2022/GX010112": [
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010123": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Taladthai_2021/GX024430": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX024614": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Ubon_2022/GH010238": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX044613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010139": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mawanella_2022/GX010139": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX074613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010116": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010104": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX094613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Taladthai_2021/GX044430": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010128": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX084613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX094614": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX024613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mawanella_2022/GX010144": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Hanwella_2022/GX010106": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX234613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX044614": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX214613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX104614": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010137": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX184613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010130": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010103": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX144613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010118": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020101": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020127": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010114": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT55": [
+        "train",
+        "val"
+      ],
+      "Ubon_2022/GH010237": [
+        "test",
+        "train"
+      ],
+      "Chiangrai_2021/GH010102": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010111": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Taladthai_2021/GX034429": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Hanwella_2022/GX010105": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX154613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020116": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020126": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT71": [
+        "train",
+        "val"
+      ],
+      "Hanwella_2022/GX010108": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010122": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mawanella_2022/GX040149": [
+        "train",
+        "val"
+      ],
+      "Mawanella_2022/GX020140": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020106": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010138": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Hanwella_2022/GX010111": [
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020124": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010143": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020119": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Hanwella_2022/GX010109": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010146": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX254613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Ubon_2022/GH010244": [
+        "test",
+        "train"
+      ],
+      "Chiangrai_2021/GH020107": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010141": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT20": [
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020103": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Hanwella_2022/GX010113": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT159": [
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010136": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020132": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010109": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010126": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010101": [
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020109": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010140": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010115": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020135": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mawanella_2022/GX010145": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010119": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010112": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT49": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT54": [
+        "test",
+        "train"
+      ],
+      "Chiangrai_2021/GH010135": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mawanella_2022/GX030150": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010132": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT58": [
+        "test",
+        "train"
+      ],
+      "Chiangrai_2021/GH020128": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mawanella_2022/GX060155": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010124": [
+        "test",
+        "train"
+      ],
+      "Chiangrai_2021/GH020105": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010147": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT101": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT32": [
+        "train",
+        "val"
+      ],
+      "Mawanella_2022/GX010146": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020114": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010148": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020130": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT23": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT68": [
+        "test",
+        "train"
+      ],
+      "Chiangrai_2021/GH020112": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020123": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020111": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010106": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Ubon_2022/GH010235": [
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020104": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020122": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT15": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT1": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT36": [
+        "test",
+        "train"
+      ],
+      "Chiangrai_2021/GH020102": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT18": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010110": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT21": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT136": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT187": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT66": [
+        "test",
+        "train"
+      ],
+      "Ubon_2022/GH010240": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT83": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT22": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT53": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT17": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT181": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT186": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT115": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT84": [
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020110": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT150": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT88": [
+        "train",
+        "val"
+      ],
+      "Mawanella_2022/GX010137": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT48": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT75": [
+        "train",
+        "val"
+      ],
+      "Ubon_2022/GH010245": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT12": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT13": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT138": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT33": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT74": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT24": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT171": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT41": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT10": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT42": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT179": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT70": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT133": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT67": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT189": [
+        "test",
+        "train"
+      ],
+      "Ubon_2022/GH010239": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT123": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT109": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT172": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT157": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT182": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT86": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT190": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT35": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT87": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT183": [
+        "test",
+        "val"
+      ],
+      "Mekong_2020/ATT185": [
+        "test",
+        "val"
+      ],
+      "Mekong_2020/ATT2": [
+        "test",
+        "val"
+      ],
+      "Mekong_2020/ATT118": [
+        "test",
+        "val"
+      ],
+      "Mekong_2020/ATT69": [
+        "test",
+        "val"
+      ]
+    },
+    "unresolved": [],
+    "unmatched_mekong_singletons": []
+  },
+  "singleton": {
+    "policy": "singleton",
+    "image_counts": {
+      "train": 9798,
+      "val": 1960,
+      "test": 1306
+    },
+    "unique_groups": 375,
+    "groups_per_split": {
+      "train": 340,
+      "val": 183,
+      "test": 167
+    },
+    "membership_counts": {
+      "train+val+test": 119,
+      "train": 149,
+      "train+val": 42,
+      "train+test": 30,
+      "val": 17,
+      "val+test": 5,
+      "test": 13
+    },
+    "multi_split_groups": 196,
+    "overlap_groups": {
+      "Rangsit_2021/GX134613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX034613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX114614": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX244613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX204613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010127": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Taladthai_2021/GX014430": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX064614": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX074614": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX054613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mawanella_2022/GX030139": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010105": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Taladthai_2021/GX054429": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Taladthai_2021/GX014429": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX224613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX054614": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX124613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Taladthai_2021/GX024429": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX114613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX174613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX124614": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Taladthai_2021/GX064430": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX014614": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX064613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Taladthai_2021/GX034430": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Hanwella_2022/GX010104": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX164613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX034614": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX194613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Taladthai_2021/GX044429": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Ubon_2022/GH010236": [
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/piles": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010107": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Taladthai_2021/GX054430": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Taladthai_2021/GX064429": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010145": [
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX084614": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX014613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT62": [
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX104613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Hanwella_2022/GX010112": [
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010123": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Taladthai_2021/GX024430": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX024614": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Ubon_2022/GH010238": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX044613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010139": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mawanella_2022/GX010139": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX074613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010116": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010104": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX094613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Taladthai_2021/GX044430": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010128": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX084613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX094614": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX024613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mawanella_2022/GX010144": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Hanwella_2022/GX010106": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX234613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX044614": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX214613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX104614": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010137": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX184613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010130": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010103": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX144613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010118": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020101": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020127": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010114": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT55": [
+        "train",
+        "val"
+      ],
+      "Ubon_2022/GH010237": [
+        "test",
+        "train"
+      ],
+      "Chiangrai_2021/GH010102": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010111": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Taladthai_2021/GX034429": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Hanwella_2022/GX010105": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX154613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020116": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020126": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT71": [
+        "train",
+        "val"
+      ],
+      "Hanwella_2022/GX010108": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010122": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mawanella_2022/GX040149": [
+        "train",
+        "val"
+      ],
+      "Mawanella_2022/GX020140": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020106": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010138": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Hanwella_2022/GX010111": [
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020124": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010143": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020119": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Hanwella_2022/GX010109": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010146": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Rangsit_2021/GX254613": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Ubon_2022/GH010244": [
+        "test",
+        "train"
+      ],
+      "Chiangrai_2021/GH020107": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010141": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT20": [
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020103": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Hanwella_2022/GX010113": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT159": [
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010136": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020132": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010109": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010126": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010101": [
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020109": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010140": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010115": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020135": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mawanella_2022/GX010145": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010119": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010112": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT49": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT54": [
+        "test",
+        "train"
+      ],
+      "Chiangrai_2021/GH010135": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mawanella_2022/GX030150": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010132": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT58": [
+        "test",
+        "train"
+      ],
+      "Chiangrai_2021/GH020128": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mawanella_2022/GX060155": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010124": [
+        "test",
+        "train"
+      ],
+      "Chiangrai_2021/GH020105": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010147": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT101": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT32": [
+        "train",
+        "val"
+      ],
+      "Mawanella_2022/GX010146": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020114": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010148": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020130": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT23": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT68": [
+        "test",
+        "train"
+      ],
+      "Chiangrai_2021/GH020112": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020123": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020111": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010106": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Ubon_2022/GH010235": [
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020104": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020122": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT15": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT1": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT36": [
+        "test",
+        "train"
+      ],
+      "Chiangrai_2021/GH020102": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT18": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH010110": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT21": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT136": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT187": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT66": [
+        "test",
+        "train"
+      ],
+      "Ubon_2022/GH010240": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT83": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT22": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT53": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT17": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT181": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT186": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT115": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT84": [
+        "train",
+        "val"
+      ],
+      "Chiangrai_2021/GH020110": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT150": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT88": [
+        "train",
+        "val"
+      ],
+      "Mawanella_2022/GX010137": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT48": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT75": [
+        "train",
+        "val"
+      ],
+      "Ubon_2022/GH010245": [
+        "test",
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT12": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT13": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT138": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT33": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT74": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT24": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT171": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT41": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT10": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT42": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT179": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT70": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT133": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT67": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT189": [
+        "test",
+        "train"
+      ],
+      "Ubon_2022/GH010239": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT123": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT109": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT172": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT157": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT182": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT86": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT190": [
+        "test",
+        "train"
+      ],
+      "Mekong_2020/ATT35": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT87": [
+        "train",
+        "val"
+      ],
+      "Mekong_2020/ATT183": [
+        "test",
+        "val"
+      ],
+      "Mekong_2020/ATT185": [
+        "test",
+        "val"
+      ],
+      "Mekong_2020/ATT2": [
+        "test",
+        "val"
+      ],
+      "Mekong_2020/ATT118": [
+        "test",
+        "val"
+      ],
+      "Mekong_2020/ATT69": [
+        "test",
+        "val"
+      ]
+    },
+    "unresolved": [],
+    "unmatched_mekong_singletons": [
+      "Mekong_2020/UNMATCHED/15815000845138764992574294229303.jpg",
+      "Mekong_2020/UNMATCHED/15827077730558065475701396371366.jpg"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+﻿sample,image_id,priority,review_task,human_current_status,required_evidence,training_status
+13,47317,P1,Confirm bounding-box completeness for the identified plastic bottle,plastic_beverage_bottle; material=plastic; bbox=unresolved,Compare the original image with annotation coordinates,HOLD_PENDING_BBOX_CONFIRMATION
+15,46683,P1,Confirm bounding-box completeness for the identified plastic bottle,plastic_beverage_bottle; material=plastic; bbox=unresolved,Compare the original image with annotation coordinates,HOLD_PENDING_BBOX_CONFIRMATION
+17,63727,P1,Resolve material of the human-confirmed bottle,bottle_material_unresolved; material=unknown; bbox=correct,Inspect original object for reliable plastic-versus-other material evidence,HOLD_MATERIAL_UNRESOLVED
+19,63312,P2,Resolve material and bounding-box correctness,bottle_material_unresolved; material=unknown; bbox=unresolved,Inspect original object material and compare annotation coordinates,HOLD_MATERIAL_AND_BBOX_UNRESOLVED
+20,63129,P2,Resolve material and bounding-box correctness,bottle_material_unresolved; material=unknown; bbox=unresolved,Inspect original object material and compare annotation coordinates,HOLD_MATERIAL_AND_BBOX_UNRESOLVED
+21,62737,P2,Resolve material and bounding-box correctness,bottle_material_unresolved; material=unknown; bbox=unresolved,Inspect original object material and compare annotation coordinates,HOLD_MATERIAL_AND_BBOX_UNRESOLVED
+22,62893,P2,Resolve material and bounding-box correctness,bottle_material_unresolved; material=unknown; bbox=unresolved,Inspect original object material and compare annotation coordinates,HOLD_MATERIAL_AND_BBOX_UNRESOLVED
+23,62750,P2,Resolve material and bounding-box correctness,bottle_material_unresolved; material=unknown; bbox=unresolved,Inspect original object material and compare annotation coordinates,HOLD_MATERIAL_AND_BBOX_UNRESOLVED
+25,6956,P2,Resolve material and bounding-box correctness,bottle_material_unresolved; material=unknown; bbox=unresolved,Inspect original object material and compare annotation coordinates,HOLD_MATERIAL_AND_BBOX_UNRESOLVED
+14,44484,P3,Retain as unidentifiable; do not assign a target class,unidentifiable; material=unknown; bbox=unresolved,No reliable object identity; bounding-box correctness also unresolved,HOLD_UNIDENTIFIABLE
+24,63012,P3,Retain as unidentifiable; do not assign a target class,unidentifiable; material=unknown; bbox=correct,Object identity unresolved; user confirmed box correctness,HOLD_UNIDENTIFIABLE
+27,9928,P3,Retain as unidentifiable; do not assign a target class,unidentifiable; material=unknown; bbox=correct,Object identity unresolved; user confirmed box correctness,HOLD_UNIDENTIFIABLE
+32,4437,P3,Retain as unidentifiable; do not assign a target class,unidentifiable; material=unknown; bbox=correct,Object identity unresolved; user confirmed box correctness,HOLD_UNIDENTIFIABLE
+33,62648,P3,Retain as unidentifiable; do not assign a target class,unidentifiable; material=unknown; bbox=correct,Object identity unresolved; user confirmed box correctness,HOLD_UNIDENTIFIABLE

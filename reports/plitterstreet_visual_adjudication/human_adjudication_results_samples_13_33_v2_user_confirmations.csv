@@ -1,0 +1,22 @@
+﻿sample,image_id,annotation_ids,human_object_identity,human_material,target_class_eligibility,bbox_correctness,final_human_decision,reviewer,review_date,human_review_notes
+13,47317,135831,plastic_beverage_bottle,plastic,eligible,unresolved,HOLD_FOR_ADJUDICATION,,2026-12-01,User visual judgment: identifiable plastic beverage bottle. Bounding box correctness was not explicitly confirmed; kept unresolved.
+14,44484,196835,unidentifiable,unknown,unresolved,unresolved,HOLD_FOR_ADJUDICATION,,2026-12-01,User's later clarification: sample is unknown/unidentifiable. This later judgment supersedes any earlier tentative impression.
+15,46683,137276,plastic_beverage_bottle,plastic,eligible,unresolved,HOLD_FOR_ADJUDICATION,,2026-12-01,User visual judgment: identifiable plastic beverage bottle. Bounding box correctness was not explicitly confirmed; kept unresolved.
+16,47902,137978,plastic_beverage_bottle,plastic,eligible,correct,ACCEPT,,2026-12-01,User explicitly confirmed: plastic beverage bottle; red bounding box is correct.
+17,63727,176721,bottle_material_unresolved,unknown,unresolved,correct,HOLD_FOR_ADJUDICATION,,2026-12-01,User explicitly confirmed the object is a bottle and the red bounding box is correct; material remains unconfirmed.
+18,63774,176665,plastic_beverage_bottle,plastic,eligible,correct,ACCEPT,,2026-12-01,User explicitly confirmed: plastic beverage bottle; red bounding box is correct.
+19,63312,176730,bottle_material_unresolved,unknown,unresolved,unresolved,HOLD_FOR_ADJUDICATION,,2026-12-01,User judged the object recognizable as a bottle to some extent; material was not confirmed. Plastic classification is not assumed.
+20,63129,196444,bottle_material_unresolved,unknown,unresolved,unresolved,HOLD_FOR_ADJUDICATION,,2026-12-01,User judged the object recognizable as a bottle to some extent; material was not confirmed. Plastic classification is not assumed.
+21,62737,169060,bottle_material_unresolved,unknown,unresolved,unresolved,HOLD_FOR_ADJUDICATION,,2026-12-01,User judged the object recognizable as a bottle to some extent; material was not confirmed. Plastic classification is not assumed.
+22,62893,171485,bottle_material_unresolved,unknown,unresolved,unresolved,HOLD_FOR_ADJUDICATION,,2026-12-01,User judged the object recognizable as a bottle to some extent; material was not confirmed. Plastic classification is not assumed.
+23,62750,171794,bottle_material_unresolved,unknown,unresolved,unresolved,HOLD_FOR_ADJUDICATION,,2026-12-01,User judged the object recognizable as a bottle to some extent; material was not confirmed. Plastic classification is not assumed.
+24,63012,171616,unidentifiable,unknown,unresolved,correct,HOLD_FOR_ADJUDICATION,,2026-12-01,User explicitly confirmed the red bounding box is correct; object identity remains unknown.
+25,6956,73540,bottle_material_unresolved,unknown,unresolved,unresolved,HOLD_FOR_ADJUDICATION,,2026-12-01,User judged the object recognizable as a bottle to some extent; material was not confirmed. Plastic classification is not assumed.
+26,13296,54527,plastic_beverage_bottle,plastic,eligible,correct,ACCEPT,,2026-12-01,User explicitly confirmed: plastic beverage bottle; red bounding box is correct.
+27,9928,50671,unidentifiable,unknown,unresolved,correct,HOLD_FOR_ADJUDICATION,,2026-12-01,User explicitly confirmed the red bounding box is correct; object identity remains unknown.
+28,6825,42448,plastic_beverage_bottle,plastic,eligible,correct,ACCEPT,,2026-12-01,User explicitly confirmed: plastic beverage bottle; red bounding box is correct.
+29,3315,7874,plastic_beverage_bottle,plastic,eligible,correct,ACCEPT,,2026-12-01,User explicitly confirmed: plastic beverage bottle; red bounding box is correct.
+30,5657,16888,plastic_beverage_bottle,plastic,eligible,correct,ACCEPT,,2026-12-01,User explicitly confirmed: plastic beverage bottle; red bounding box is correct.
+31,3597,8313,plastic_beverage_bottle,plastic,eligible,correct,ACCEPT,,2026-12-01,User explicitly confirmed: plastic beverage bottle; red bounding box is correct.
+32,4437,4872,unidentifiable,unknown,unresolved,correct,HOLD_FOR_ADJUDICATION,,2026-12-01,User explicitly confirmed the red bounding box is correct; object identity remains unknown.
+33,62648,196499,unidentifiable,unknown,unresolved,correct,HOLD_FOR_ADJUDICATION,,2026-12-01,User explicitly confirmed the red bounding box is correct; object identity remains unknown.
